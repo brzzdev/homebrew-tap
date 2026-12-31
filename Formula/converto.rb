@@ -1,8 +1,8 @@
 class Converto < Formula
   desc "Shrink the images and videos in a folder"
   homepage "https://github.com/brzzdev/converto"
-  url "https://github.com/brzzdev/converto/releases/download/v0.1.1/converto-aarch64-apple-darwin.tar.gz"
-  sha256 "1c58030a1737a7904a4ceb5d47d6dfa2e53b14506640c15ddb1a341187f37575"
+  url "https://github.com/brzzdev/converto/releases/download/v0.2.0/converto-aarch64-apple-darwin.tar.gz"
+  sha256 "112a8c5658f44ad603765ea2a5351e1d5d00893d547458baffeabeefc2042062"
   license "AGPL-3.0-or-later"
 
   depends_on "ffmpeg"
@@ -16,12 +16,12 @@ class Converto < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/brzzdev/converto/releases/download/v0.1.1/converto-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1af7eb0566969627fe11e4b19d41563594afb92592d4220066ec95e7f79c2701"
+      url "https://github.com/brzzdev/converto/releases/download/v0.2.0/converto-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "80d747258f1c0ee653a63df339ce7125112e508859364d8691ca477f3e1b0365"
     end
     on_intel do
-      url "https://github.com/brzzdev/converto/releases/download/v0.1.1/converto-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2b29bb474c4da773d2b590a16f09943c3f16c85c7578ce9bf679bbf3e48baf7a"
+      url "https://github.com/brzzdev/converto/releases/download/v0.2.0/converto-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "53ce8ae63cc19064d55cc3714b07408fa1d35db4b857734e36c0a7fec8c5d5d1"
     end
   end
 
